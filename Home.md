@@ -1,7 +1,3 @@
-Certainly! Below is a detailed wiki for your project. This wiki provides an overview of your project, instructions for setting it up, and descriptions of each view, including their purpose, expected input, and output.
-
----
-
 # Project Wiki
 
 ## Table of Contents
